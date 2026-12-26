@@ -1,6 +1,6 @@
 // Page et contenu (chiffré) gardés sur le téléphone. Réseau d'abord. Remplace l'ancienne mémoire de l'app.
-const CACHE = "resto-prive-d15bbb4aca52";
-const FICHIERS = ["./", "manifest.json", "assets/icon.svg", "app.enc.bin?v=d15bbb4aca52", "ugc_bercy_showtimes.json"];
+const CACHE = "resto-prive-3ee474bf967f";
+const FICHIERS = ["./", "manifest.json", "assets/icon.svg", "app.enc.bin?v=3ee474bf967f", "ugc_bercy_showtimes.json"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE)
   .then((c) => c.addAll(FICHIERS.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys()
