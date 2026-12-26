@@ -101,28 +101,50 @@ def fetch_ugc_bercy_day(date_str):
 
     return movies
 
-def build_showtimes_bundle(base_date_str="2026-11-05", days=5):
-    base_dt = datetime.strptime(base_date_str, "%Y-%m-%d")
-    by_date = {}
-    master_map = {}
-    for i in range(days):
-        d_str = (base_dt + timedelta(days=i)).strftime("%Y-%m-%d")
-        day_movies = fetch_ugc_bercy_day(d_str)
-        if day_movies:
-            by_date[d_str] = day_movies
-            for mv in day_movies:
-                if mv["id"] not in master_map:
-                    master_map[mv["id"]] = mv
-    default_movies = by_date.get(base_date_str) or list(master_map.values())
+FICHIER = "ugc_bercy_showtimes.json"
+JOURS = 15
+
+
+def aujourdhui():
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Paris"))
+
+
+def build_showtimes_bundle(jours=JOURS):
+    """Programme du jour (heure de Paris) et des jours suivants déjà publiés."""
+    base = aujourdhui()
+    by_date, films = {}, {}
+    for i in range(jours):
+        d = (base + timedelta(days=i)).strftime("%Y-%m-%d")
+        jour = fetch_ugc_bercy_day(d)
+        if jour:
+            by_date[d] = jour
+            for m in jour:
+                films.setdefault(m["id"], m)
     return {
         "theater": "UGC Ciné Cité Bercy (2 Cour Saint-Émilion, 75012 Paris)",
-        "updatedAt": base_date_str,
-        "movies": default_movies,
-        "byDate": by_date
+        "updatedAt": base.strftime("%Y-%m-%d"),
+        "echecs": 0,
+        "movies": by_date.get(base.strftime("%Y-%m-%d")) or list(films.values()),
+        "byDate": by_date,
     }
 
+
 if __name__ == "__main__":
-    bundle = build_showtimes_bundle("2026-11-05", days=5)
-    with open("ugc_bercy_showtimes.json", "w", encoding="utf-8") as f:
-        json.dump(bundle, f, ensure_ascii=False, indent=2)
-    print("Updated ugc_bercy_showtimes.json with full synopses and exact AlloCiné Presse + Spectateurs ratings.")
+    b = build_showtimes_bundle()
+    n = sum(len(m["slots"]) for j in b["byDate"].values() for m in j)
+    if n < 10:  # rien trouvé : garder l'ancien programme et compter l'échec (signalé sur le Mac à partir du 2e)
+        try:
+            with open(FICHIER, encoding="utf-8") as f:
+                ancien = json.load(f)
+        except (OSError, ValueError):
+            ancien = {"updatedAt": "", "movies": [], "byDate": {}}
+        jour = aujourdhui().strftime("%Y-%m-%d")
+        if ancien.get("dernierEchec") != jour:  # un seul échec compté par jour
+            ancien["echecs"] = int(ancien.get("echecs") or 0) + 1
+            ancien["dernierEchec"] = jour
+        b = ancien
+        print("::warning::Aucune séance trouvée, échec n° %d" % b["echecs"])
+    with open(FICHIER, "w", encoding="utf-8") as f:
+        json.dump(b, f, ensure_ascii=False, indent=1)
+    print("%d jours, %d séances" % (len(b["byDate"]), n))
