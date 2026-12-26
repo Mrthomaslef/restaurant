@@ -1,0 +1,18 @@
+{
+  "name": "Resto & Ciné",
+  "short_name": "Resto & Ciné",
+  "description": "Sorties restaurant et cinéma",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FCF8F2",
+  "theme_color": "#BE123C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
