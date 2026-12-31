@@ -1,6 +1,6 @@
 {
  "theater": "UGC Ciné Cité Bercy (2 Cour Saint-Émilion, 75012 Paris)",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "echecs": 0,
  "movies": [
   {
@@ -13,29 +13,24 @@
    "pressRating": "4,2",
    "pressCount": 44,
    "userRating": "4,3",
-   "userCount": 171,
+   "userCount": 291,
    "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
    "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
    "slots": [
     {
      "time": "10:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512265&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512201&part=all"
     },
     {
-     "time": "13:30",
+     "time": "14:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512202&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512178&part=all"
     },
     {
-     "time": "17:00",
+     "time": "18:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512263&part=all"
-    },
-    {
-     "time": "20:30",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091510042&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512137&part=all"
     }
    ]
   },
@@ -44,44 +39,39 @@
    "title": "Avis de tempête",
    "runtime": "1h 31min",
    "genres": "Comédie",
-   "rating": "2,3",
-   "ratingNum": 2.3,
+   "rating": "2,1",
+   "ratingNum": 2.1,
    "pressRating": "3,0",
    "pressCount": 6,
-   "userRating": "2,3",
-   "userCount": 16,
+   "userRating": "2,1",
+   "userCount": 70,
    "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
    "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
    "slots": [
     {
      "time": "10:30",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512133&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512116&part=all"
     },
     {
      "time": "14:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512117&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512118&part=all"
     },
     {
      "time": "16:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512119&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512120&part=all"
     },
     {
      "time": "18:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512121&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512122&part=all"
     },
     {
      "time": "20:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512123&part=all"
-    },
-    {
-     "time": "22:00",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512125&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512124&part=all"
     }
    ]
   },
@@ -90,44 +80,39 @@
    "title": "L’Homme qui s’envola",
    "runtime": "1h 37min",
    "genres": "Thriller",
-   "rating": "3,8",
-   "ratingNum": 3.8,
+   "rating": "3,5",
+   "ratingNum": 3.5,
    "pressRating": "3,2",
    "pressCount": 8,
-   "userRating": "3,8",
-   "userCount": 50,
+   "userRating": "3,5",
+   "userCount": 149,
    "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
    "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
    "slots": [
     {
      "time": "10:45",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512183&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512184&part=all"
     },
     {
      "time": "13:30",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512185&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512186&part=all"
     },
     {
      "time": "15:40",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512187&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512188&part=all"
     },
     {
      "time": "17:50",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512190&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512199&part=all"
     },
     {
      "time": "20:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512191&part=all"
-    },
-    {
-     "time": "22:10",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512193&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512192&part=all"
     }
    ]
   },
@@ -141,74 +126,59 @@
    "pressRating": "2,4",
    "pressCount": 26,
    "userRating": "3,0",
-   "userCount": 5426,
+   "userCount": 5525,
    "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
    "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
    "slots": [
     {
      "time": "10:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512207&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512208&part=all"
     },
     {
      "time": "10:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512279&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512280&part=all"
     },
     {
      "time": "10:45",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512217&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512218&part=all"
     },
     {
      "time": "13:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512209&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512210&part=all"
     },
     {
      "time": "13:30",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512281&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512282&part=all"
     },
     {
      "time": "14:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512219&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512232&part=all"
     },
     {
      "time": "16:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512211&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512212&part=all"
     },
     {
      "time": "16:45",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512283&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512284&part=all"
     },
     {
      "time": "17:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512243&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512244&part=all"
     },
     {
      "time": "19:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512213&part=all"
-    },
-    {
-     "time": "20:00",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512285&part=all"
-    },
-    {
-     "time": "20:30",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512245&part=all"
-    },
-    {
-     "time": "22:00",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512215&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512214&part=all"
     }
    ]
   },
@@ -217,64 +187,54 @@
    "title": "Jumanji : Bienvenue dans notre monde",
    "runtime": "2h 01min",
    "genres": "Aventure • Comédie",
-   "rating": "2,9",
-   "ratingNum": 2.9,
+   "rating": "3,0",
+   "ratingNum": 3.0,
    "pressRating": "3,0",
    "pressCount": 10,
-   "userRating": "2,9",
-   "userCount": 674,
+   "userRating": "3,0",
+   "userCount": 724,
    "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
    "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
    "slots": [
     {
      "time": "10:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512224&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512225&part=all"
     },
     {
      "time": "10:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512234&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512235&part=all"
     },
     {
      "time": "13:30",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512226&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512227&part=all"
     },
     {
      "time": "13:45",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512236&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512237&part=all"
     },
     {
      "time": "16:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512228&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512229&part=all"
     },
     {
      "time": "16:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512238&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512239&part=all"
     },
     {
      "time": "19:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512240&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512241&part=all"
     },
     {
      "time": "19:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512230&part=all"
-    },
-    {
-     "time": "21:45",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512223&part=all"
-    },
-    {
-     "time": "22:00",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512233&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512231&part=all"
     }
    ]
   },
@@ -288,34 +248,29 @@
    "pressRating": "3,8",
    "pressCount": 36,
    "userRating": "4,3",
-   "userCount": 1434,
+   "userCount": 1513,
    "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
    "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
    "slots": [
     {
      "time": "10:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512161&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512162&part=all"
     },
     {
-     "time": "13:30",
+     "time": "13:45",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512200&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512287&part=all"
     },
     {
-     "time": "16:15",
+     "time": "16:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512163&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512164&part=all"
     },
     {
-     "time": "19:00",
+     "time": "19:15",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512165&part=all"
-    },
-    {
-     "time": "21:45",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512168&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512166&part=all"
     }
    ]
   },
@@ -329,34 +284,34 @@
    "pressRating": "3,1",
    "pressCount": 26,
    "userRating": "3,7",
-   "userCount": 1419,
+   "userCount": 1442,
    "poster": "https://fr.web.img5.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
    "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
    "slots": [
     {
      "time": "10:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512127&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512128&part=all"
     },
     {
      "time": "14:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512129&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512130&part=all"
     },
     {
      "time": "16:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512131&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512132&part=all"
     },
     {
      "time": "18:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512145&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512156&part=all"
     },
     {
      "time": "20:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512157&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512158&part=all"
     }
    ]
   },
@@ -370,34 +325,29 @@
    "pressRating": "3,3",
    "pressCount": 35,
    "userRating": "4,1",
-   "userCount": 4226,
+   "userCount": 4317,
    "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
    "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
    "slots": [
     {
      "time": "10:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512269&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512270&part=all"
     },
     {
      "time": "13:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512271&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512272&part=all"
     },
     {
-     "time": "16:00",
+     "time": "16:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512273&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512274&part=all"
     },
     {
-     "time": "18:45",
+     "time": "19:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512275&part=all"
-    },
-    {
-     "time": "21:30",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512286&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512277&part=all"
     }
    ]
   },
@@ -411,29 +361,29 @@
    "pressRating": "3,1",
    "pressCount": 23,
    "userRating": "3,6",
-   "userCount": 1010,
+   "userCount": 1033,
    "poster": "https://fr.web.img5.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
    "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique.",
    "slots": [
     {
      "time": "10:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512195&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512196&part=all"
     },
     {
-     "time": "13:30",
+     "time": "13:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512197&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512198&part=all"
     },
     {
-     "time": "15:45",
+     "time": "15:10",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512180&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512189&part=all"
     },
     {
-     "time": "18:00",
+     "time": "17:20",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512179&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512296&part=all"
     }
    ]
   },
@@ -447,29 +397,60 @@
    "pressRating": "3,0",
    "pressCount": 25,
    "userRating": "3,8",
-   "userCount": 3850,
+   "userCount": 3886,
    "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
    "slots": [
     {
      "time": "10:15",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512169&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512170&part=all"
     },
     {
-     "time": "14:15",
+     "time": "15:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512175&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512176&part=all"
     },
     {
-     "time": "17:30",
+     "time": "18:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512171&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512172&part=all"
+    }
+   ]
+  },
+  {
+   "id": "1000004507",
+   "title": "Angry Birds - La grande envolée",
+   "runtime": "1h 38min",
+   "genres": "Animation • Famille",
+   "rating": "3,2",
+   "ratingNum": 3.2,
+   "pressRating": "2,7",
+   "pressCount": 17,
+   "userRating": "3,2",
+   "userCount": 75,
+   "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
+   "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
+   "slots": [
+    {
+     "time": "10:15",
+     "version": "VF",
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512252&part=all"
     },
     {
-     "time": "20:45",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512173&part=all"
+     "time": "13:45",
+     "version": "VF",
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512255&part=all"
+    },
+    {
+     "time": "15:45",
+     "version": "VF",
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512256&part=all"
+    },
+    {
+     "time": "17:45",
+     "version": "VF",
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512258&part=all"
     }
    ]
   },
@@ -483,64 +464,49 @@
    "pressRating": "3,9",
    "pressCount": 34,
    "userRating": "4,1",
-   "userCount": 5340,
+   "userCount": 5523,
    "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
    "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
    "slots": [
     {
      "time": "10:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512293&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512292&part=all"
     },
     {
      "time": "11:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512155&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512147&part=all"
     },
     {
      "time": "14:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512291&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512290&part=all"
     },
     {
      "time": "15:00",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512148&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512149&part=all"
     },
     {
      "time": "16:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512221&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512220&part=all"
     },
     {
      "time": "17:15",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512289&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512288&part=all"
     },
     {
      "time": "18:15",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512150&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512151&part=all"
     },
     {
      "time": "19:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512203&part=all"
-    },
-    {
-     "time": "21:00",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512294&part=all"
-    },
-    {
-     "time": "21:30",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512152&part=all"
-    },
-    {
-     "time": "22:00",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512205&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512204&part=all"
     }
    ]
   },
@@ -554,65 +520,24 @@
    "pressRating": "3,8",
    "pressCount": 44,
    "userRating": "4,3",
-   "userCount": 1883,
+   "userCount": 1929,
    "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
    "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
    "slots": [
     {
      "time": "10:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512276&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512266&part=all"
     },
     {
-     "time": "13:45",
+     "time": "14:15",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512254&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512246&part=all"
     },
     {
-     "time": "17:00",
+     "time": "18:00",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512247&part=all"
-    },
-    {
-     "time": "20:30",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512249&part=all"
-    }
-   ]
-  },
-  {
-   "id": "1000004507",
-   "title": "Angry Birds - La grande envolée",
-   "runtime": "1h 38min",
-   "genres": "Animation • Famille",
-   "rating": "3,1",
-   "ratingNum": 3.1,
-   "pressRating": "2,7",
-   "pressCount": 17,
-   "userRating": "3,1",
-   "userCount": 69,
-   "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
-   "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
-   "slots": [
-    {
-     "time": "11:00",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512251&part=all"
-    },
-    {
-     "time": "13:45",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512253&part=all"
-    },
-    {
-     "time": "15:45",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512264&part=all"
-    },
-    {
-     "time": "17:45",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512257&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512248&part=all"
     }
    ]
   },
@@ -631,35 +556,14 @@
    "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé.",
    "slots": [
     {
-     "time": "13:45",
+     "time": "10:45",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512135&part=all"
-    }
-   ]
-  },
-  {
-   "id": "316136",
-   "title": "Camembert",
-   "runtime": "1h 31min",
-   "genres": "Comédie",
-   "rating": "3,7",
-   "ratingNum": 3.7,
-   "pressRating": "3,3",
-   "pressCount": 30,
-   "userRating": "3,7",
-   "userCount": 2148,
-   "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-   "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
-   "slots": [
-    {
-     "time": "20:00",
-     "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512259&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512136&part=all"
     },
     {
-     "time": "22:00",
+     "time": "13:45",
      "version": "VF",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512261&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512134&part=all"
     }
    ]
   },
@@ -673,744 +577,40 @@
    "pressRating": "4,2",
    "pressCount": 30,
    "userRating": "4,4",
-   "userCount": 1068,
+   "userCount": 1099,
    "poster": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
    "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables.",
    "slots": [
     {
-     "time": "20:15",
+     "time": "19:30",
      "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512159&part=all"
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512160&part=all"
     }
    ]
   },
   {
-   "id": "1000014559",
-   "title": "Paper Tiger",
-   "runtime": "1h 54min",
-   "genres": "Thriller • Policier",
-   "rating": "3,9",
-   "ratingNum": 3.9,
-   "pressRating": "4,3",
-   "pressCount": 43,
-   "userRating": "3,9",
-   "userCount": 3000,
-   "poster": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-   "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+   "id": "316136",
+   "title": "Camembert",
+   "runtime": "1h 31min",
+   "genres": "Comédie",
+   "rating": "3,7",
+   "ratingNum": 3.7,
+   "pressRating": "3,3",
+   "pressCount": 30,
+   "userRating": "3,7",
+   "userCount": 2155,
+   "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
+   "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
    "slots": [
     {
-     "time": "22:00",
-     "version": "VOST",
-     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512181&part=all"
+     "time": "20:00",
+     "version": "VF",
+     "url": "https://www.ugc.fr/reservationSeances.html?id=330091512260&part=all"
     }
    ]
   }
  ],
  "byDate": {
-  "2026-12-30": [
-   {
-    "id": "1000051707",
-    "title": "You Can See Everything",
-    "runtime": "2h 54min",
-    "genres": "Documentaire",
-    "rating": "4,3",
-    "ratingNum": 4.3,
-    "pressRating": "4,2",
-    "pressCount": 44,
-    "userRating": "4,3",
-    "userCount": 171,
-    "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
-    "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
-    "slots": [
-     {
-      "time": "10:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512265&part=all"
-     },
-     {
-      "time": "13:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512202&part=all"
-     },
-     {
-      "time": "17:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512263&part=all"
-     },
-     {
-      "time": "20:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091510042&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000031926",
-    "title": "Avis de tempête",
-    "runtime": "1h 31min",
-    "genres": "Comédie",
-    "rating": "2,3",
-    "ratingNum": 2.3,
-    "pressRating": "3,0",
-    "pressCount": 6,
-    "userRating": "2,3",
-    "userCount": 16,
-    "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
-    "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
-    "slots": [
-     {
-      "time": "10:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512133&part=all"
-     },
-     {
-      "time": "14:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512117&part=all"
-     },
-     {
-      "time": "16:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512119&part=all"
-     },
-     {
-      "time": "18:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512121&part=all"
-     },
-     {
-      "time": "20:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512123&part=all"
-     },
-     {
-      "time": "22:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512125&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000036227",
-    "title": "L’Homme qui s’envola",
-    "runtime": "1h 37min",
-    "genres": "Thriller",
-    "rating": "3,8",
-    "ratingNum": 3.8,
-    "pressRating": "3,2",
-    "pressCount": 8,
-    "userRating": "3,8",
-    "userCount": 50,
-    "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
-    "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
-    "slots": [
-     {
-      "time": "10:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512183&part=all"
-     },
-     {
-      "time": "13:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512185&part=all"
-     },
-     {
-      "time": "15:40",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512187&part=all"
-     },
-     {
-      "time": "17:50",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512190&part=all"
-     },
-     {
-      "time": "20:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512191&part=all"
-     },
-     {
-      "time": "22:10",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512193&part=all"
-     }
-    ]
-   },
-   {
-    "id": "269068",
-    "title": "Avengers: Doomsday",
-    "runtime": "2h 31min",
-    "genres": "Aventure • Action",
-    "rating": "3,0",
-    "ratingNum": 3.0,
-    "pressRating": "2,4",
-    "pressCount": 26,
-    "userRating": "3,0",
-    "userCount": 5426,
-    "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
-    "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
-    "slots": [
-     {
-      "time": "10:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512207&part=all"
-     },
-     {
-      "time": "10:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512279&part=all"
-     },
-     {
-      "time": "10:45",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512217&part=all"
-     },
-     {
-      "time": "13:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512209&part=all"
-     },
-     {
-      "time": "13:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512281&part=all"
-     },
-     {
-      "time": "14:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512219&part=all"
-     },
-     {
-      "time": "16:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512211&part=all"
-     },
-     {
-      "time": "16:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512283&part=all"
-     },
-     {
-      "time": "17:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512243&part=all"
-     },
-     {
-      "time": "19:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512213&part=all"
-     },
-     {
-      "time": "20:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512285&part=all"
-     },
-     {
-      "time": "20:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512245&part=all"
-     },
-     {
-      "time": "22:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512215&part=all"
-     }
-    ]
-   },
-   {
-    "id": "274111",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "runtime": "2h 01min",
-    "genres": "Aventure • Comédie",
-    "rating": "2,9",
-    "ratingNum": 2.9,
-    "pressRating": "3,0",
-    "pressCount": 10,
-    "userRating": "2,9",
-    "userCount": 674,
-    "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
-    "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
-    "slots": [
-     {
-      "time": "10:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512224&part=all"
-     },
-     {
-      "time": "10:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512234&part=all"
-     },
-     {
-      "time": "13:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512226&part=all"
-     },
-     {
-      "time": "13:45",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512236&part=all"
-     },
-     {
-      "time": "16:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512228&part=all"
-     },
-     {
-      "time": "16:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512238&part=all"
-     },
-     {
-      "time": "19:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512240&part=all"
-     },
-     {
-      "time": "19:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512230&part=all"
-     },
-     {
-      "time": "21:45",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512223&part=all"
-     },
-     {
-      "time": "22:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512233&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000002678",
-    "title": "I Play Rocky",
-    "runtime": "2h 08min",
-    "genres": "Biopic",
-    "rating": "4,3",
-    "ratingNum": 4.3,
-    "pressRating": "3,8",
-    "pressCount": 36,
-    "userRating": "4,3",
-    "userCount": 1434,
-    "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
-    "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
-    "slots": [
-     {
-      "time": "10:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512161&part=all"
-     },
-     {
-      "time": "13:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512200&part=all"
-     },
-     {
-      "time": "16:15",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512163&part=all"
-     },
-     {
-      "time": "19:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512165&part=all"
-     },
-     {
-      "time": "21:45",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512168&part=all"
-     }
-    ]
-   },
-   {
-    "id": "313265",
-    "title": "Astérix - Le Royaume de Nubie",
-    "runtime": "1h 26min",
-    "genres": "Animation • Famille",
-    "rating": "3,7",
-    "ratingNum": 3.7,
-    "pressRating": "3,1",
-    "pressCount": 26,
-    "userRating": "3,7",
-    "userCount": 1419,
-    "poster": "https://fr.web.img5.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
-    "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
-    "slots": [
-     {
-      "time": "10:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512127&part=all"
-     },
-     {
-      "time": "14:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512129&part=all"
-     },
-     {
-      "time": "16:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512131&part=all"
-     },
-     {
-      "time": "18:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512145&part=all"
-     },
-     {
-      "time": "20:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512157&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000018371",
-    "title": "Changer l'eau des fleurs",
-    "runtime": "2h 18min",
-    "genres": "Drame",
-    "rating": "4,1",
-    "ratingNum": 4.1,
-    "pressRating": "3,3",
-    "pressCount": 35,
-    "userRating": "4,1",
-    "userCount": 4226,
-    "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
-    "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
-    "slots": [
-     {
-      "time": "10:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512269&part=all"
-     },
-     {
-      "time": "13:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512271&part=all"
-     },
-     {
-      "time": "16:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512273&part=all"
-     },
-     {
-      "time": "18:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512275&part=all"
-     },
-     {
-      "time": "21:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512286&part=all"
-     }
-    ]
-   },
-   {
-    "id": "312529",
-    "title": "Billie, à la croisée des mondes",
-    "runtime": "1h 46min",
-    "genres": "Animation • Famille",
-    "rating": "3,6",
-    "ratingNum": 3.6,
-    "pressRating": "3,1",
-    "pressCount": 23,
-    "userRating": "3,6",
-    "userCount": 1010,
-    "poster": "https://fr.web.img5.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
-    "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique.",
-    "slots": [
-     {
-      "time": "10:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512195&part=all"
-     },
-     {
-      "time": "13:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512197&part=all"
-     },
-     {
-      "time": "15:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512180&part=all"
-     },
-     {
-      "time": "18:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512179&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000004528",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "runtime": "2h 38min",
-    "genres": "Action • Aventure",
-    "rating": "3,8",
-    "ratingNum": 3.8,
-    "pressRating": "3,0",
-    "pressCount": 25,
-    "userRating": "3,8",
-    "userCount": 3850,
-    "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
-    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
-    "slots": [
-     {
-      "time": "10:15",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512169&part=all"
-     },
-     {
-      "time": "14:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512175&part=all"
-     },
-     {
-      "time": "17:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512171&part=all"
-     },
-     {
-      "time": "20:45",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512173&part=all"
-     }
-    ]
-   },
-   {
-    "id": "324508",
-    "title": "Dune : Troisième partie",
-    "runtime": "2h 31min",
-    "genres": "Science Fiction • Aventure",
-    "rating": "4,1",
-    "ratingNum": 4.1,
-    "pressRating": "3,9",
-    "pressCount": 34,
-    "userRating": "4,1",
-    "userCount": 5340,
-    "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
-    "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
-    "slots": [
-     {
-      "time": "10:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512293&part=all"
-     },
-     {
-      "time": "11:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512155&part=all"
-     },
-     {
-      "time": "14:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512291&part=all"
-     },
-     {
-      "time": "15:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512148&part=all"
-     },
-     {
-      "time": "16:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512221&part=all"
-     },
-     {
-      "time": "17:15",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512289&part=all"
-     },
-     {
-      "time": "18:15",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512150&part=all"
-     },
-     {
-      "time": "19:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512203&part=all"
-     },
-     {
-      "time": "21:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512294&part=all"
-     },
-     {
-      "time": "21:30",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512152&part=all"
-     },
-     {
-      "time": "22:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512205&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000024810",
-    "title": "La Bola Negra",
-    "runtime": "2h 40min",
-    "genres": "Drame",
-    "rating": "4,3",
-    "ratingNum": 4.3,
-    "pressRating": "3,8",
-    "pressCount": 44,
-    "userRating": "4,3",
-    "userCount": 1883,
-    "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
-    "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
-    "slots": [
-     {
-      "time": "10:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512276&part=all"
-     },
-     {
-      "time": "13:45",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512254&part=all"
-     },
-     {
-      "time": "17:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512247&part=all"
-     },
-     {
-      "time": "20:30",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512249&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000004507",
-    "title": "Angry Birds - La grande envolée",
-    "runtime": "1h 38min",
-    "genres": "Animation • Famille",
-    "rating": "3,1",
-    "ratingNum": 3.1,
-    "pressRating": "2,7",
-    "pressCount": 17,
-    "userRating": "3,1",
-    "userCount": 69,
-    "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
-    "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
-    "slots": [
-     {
-      "time": "11:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512251&part=all"
-     },
-     {
-      "time": "13:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512253&part=all"
-     },
-     {
-      "time": "15:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512264&part=all"
-     },
-     {
-      "time": "17:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512257&part=all"
-     }
-    ]
-   },
-   {
-    "id": "204864",
-    "title": "Le Chat chapeauté",
-    "runtime": "1h 47min",
-    "genres": "Animation • Aventure",
-    "rating": "3,0",
-    "ratingNum": 3.0,
-    "pressRating": "3,3",
-    "pressCount": 12,
-    "userRating": "3,0",
-    "userCount": 114,
-    "poster": "https://fr.web.img6.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
-    "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé.",
-    "slots": [
-     {
-      "time": "13:45",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512135&part=all"
-     }
-    ]
-   },
-   {
-    "id": "316136",
-    "title": "Camembert",
-    "runtime": "1h 31min",
-    "genres": "Comédie",
-    "rating": "3,7",
-    "ratingNum": 3.7,
-    "pressRating": "3,3",
-    "pressCount": 30,
-    "userRating": "3,7",
-    "userCount": 2148,
-    "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-    "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
-    "slots": [
-     {
-      "time": "20:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512259&part=all"
-     },
-     {
-      "time": "22:00",
-      "version": "VF",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512261&part=all"
-     }
-    ]
-   },
-   {
-    "id": "296439",
-    "title": "Wildwood : La Prophétie de la forêt",
-    "runtime": "2h 12min",
-    "genres": "Animation • Aventure",
-    "rating": "4,4",
-    "ratingNum": 4.4,
-    "pressRating": "4,2",
-    "pressCount": 30,
-    "userRating": "4,4",
-    "userCount": 1068,
-    "poster": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
-    "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables.",
-    "slots": [
-     {
-      "time": "20:15",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512159&part=all"
-     }
-    ]
-   },
-   {
-    "id": "1000014559",
-    "title": "Paper Tiger",
-    "runtime": "1h 54min",
-    "genres": "Thriller • Policier",
-    "rating": "3,9",
-    "ratingNum": 3.9,
-    "pressRating": "4,3",
-    "pressCount": 43,
-    "userRating": "3,9",
-    "userCount": 3000,
-    "poster": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-    "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
-    "slots": [
-     {
-      "time": "22:00",
-      "version": "VOST",
-      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512181&part=all"
-     }
-    ]
-   }
-  ],
   "2026-12-31": [
    {
     "id": "1000051707",
@@ -1422,7 +622,7 @@
     "pressRating": "4,2",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 163,
+    "userCount": 291,
     "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
     "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
     "slots": [
@@ -1448,12 +648,12 @@
     "title": "Avis de tempête",
     "runtime": "1h 31min",
     "genres": "Comédie",
-    "rating": "2,4",
-    "ratingNum": 2.4,
+    "rating": "2,1",
+    "ratingNum": 2.1,
     "pressRating": "3,0",
     "pressCount": 6,
-    "userRating": "2,4",
-    "userCount": 12,
+    "userRating": "2,1",
+    "userCount": 70,
     "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
     "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
     "slots": [
@@ -1489,12 +689,12 @@
     "title": "L’Homme qui s’envola",
     "runtime": "1h 37min",
     "genres": "Thriller",
-    "rating": "4,0",
-    "ratingNum": 4.0,
+    "rating": "3,5",
+    "ratingNum": 3.5,
     "pressRating": "3,2",
     "pressCount": 8,
-    "userRating": "4,0",
-    "userCount": 45,
+    "userRating": "3,5",
+    "userCount": 149,
     "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
     "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
     "slots": [
@@ -1535,7 +735,7 @@
     "pressRating": "2,4",
     "pressCount": 26,
     "userRating": "3,0",
-    "userCount": 5416,
+    "userCount": 5525,
     "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "slots": [
@@ -1596,12 +796,12 @@
     "title": "Jumanji : Bienvenue dans notre monde",
     "runtime": "2h 01min",
     "genres": "Aventure • Comédie",
-    "rating": "2,9",
-    "ratingNum": 2.9,
+    "rating": "3,0",
+    "ratingNum": 3.0,
     "pressRating": "3,0",
     "pressCount": 10,
-    "userRating": "2,9",
-    "userCount": 670,
+    "userRating": "3,0",
+    "userCount": 724,
     "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
     "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
     "slots": [
@@ -1657,7 +857,7 @@
     "pressRating": "3,8",
     "pressCount": 36,
     "userRating": "4,3",
-    "userCount": 1432,
+    "userCount": 1513,
     "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
     "slots": [
@@ -1693,7 +893,7 @@
     "pressRating": "3,1",
     "pressCount": 26,
     "userRating": "3,7",
-    "userCount": 1418,
+    "userCount": 1442,
     "poster": "https://fr.web.img5.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
     "slots": [
@@ -1734,7 +934,7 @@
     "pressRating": "3,3",
     "pressCount": 35,
     "userRating": "4,1",
-    "userCount": 4221,
+    "userCount": 4317,
     "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
     "slots": [
@@ -1770,7 +970,7 @@
     "pressRating": "3,1",
     "pressCount": 23,
     "userRating": "3,6",
-    "userCount": 1008,
+    "userCount": 1033,
     "poster": "https://fr.web.img5.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique.",
     "slots": [
@@ -1806,7 +1006,7 @@
     "pressRating": "3,0",
     "pressCount": 25,
     "userRating": "3,8",
-    "userCount": 3849,
+    "userCount": 3886,
     "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
     "slots": [
@@ -1832,12 +1032,12 @@
     "title": "Angry Birds - La grande envolée",
     "runtime": "1h 38min",
     "genres": "Animation • Famille",
-    "rating": "3,1",
-    "ratingNum": 3.1,
+    "rating": "3,2",
+    "ratingNum": 3.2,
     "pressRating": "2,7",
     "pressCount": 17,
-    "userRating": "3,1",
-    "userCount": 69,
+    "userRating": "3,2",
+    "userCount": 75,
     "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
     "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
     "slots": [
@@ -1873,7 +1073,7 @@
     "pressRating": "3,9",
     "pressCount": 34,
     "userRating": "4,1",
-    "userCount": 5323,
+    "userCount": 5523,
     "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
     "slots": [
@@ -1929,7 +1129,7 @@
     "pressRating": "3,8",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 1879,
+    "userCount": 1929,
     "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
     "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
     "slots": [
@@ -1986,7 +1186,7 @@
     "pressRating": "4,2",
     "pressCount": 30,
     "userRating": "4,4",
-    "userCount": 1063,
+    "userCount": 1099,
     "poster": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
     "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables.",
     "slots": [
@@ -2007,7 +1207,7 @@
     "pressRating": "3,3",
     "pressCount": 30,
     "userRating": "3,7",
-    "userCount": 2148,
+    "userCount": 2155,
     "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
     "slots": [
@@ -2046,12 +1246,12 @@
     "title": "L’Homme qui s’envola",
     "runtime": "1h 37min",
     "genres": "Thriller",
-    "rating": "4,0",
-    "ratingNum": 4.0,
+    "rating": "3,5",
+    "ratingNum": 3.5,
     "pressRating": "3,2",
     "pressCount": 8,
-    "userRating": "4,0",
-    "userCount": 45,
+    "userRating": "3,5",
+    "userCount": 149,
     "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
     "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
     "slots": [
@@ -2092,12 +1292,12 @@
     "title": "Avis de tempête",
     "runtime": "1h 31min",
     "genres": "Comédie",
-    "rating": "2,4",
-    "ratingNum": 2.4,
+    "rating": "2,1",
+    "ratingNum": 2.1,
     "pressRating": "3,0",
     "pressCount": 6,
-    "userRating": "2,4",
-    "userCount": 12,
+    "userRating": "2,1",
+    "userCount": 70,
     "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
     "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
     "slots": [
@@ -2143,7 +1343,7 @@
     "pressRating": "4,2",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 163,
+    "userCount": 291,
     "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
     "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
     "slots": [
@@ -2174,7 +1374,7 @@
     "pressRating": "3,9",
     "pressCount": 34,
     "userRating": "4,1",
-    "userCount": 5323,
+    "userCount": 5523,
     "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
     "slots": [
@@ -2235,12 +1435,12 @@
     "title": "Angry Birds - La grande envolée",
     "runtime": "1h 38min",
     "genres": "Animation • Famille",
-    "rating": "3,1",
-    "ratingNum": 3.1,
+    "rating": "3,2",
+    "ratingNum": 3.2,
     "pressRating": "2,7",
     "pressCount": 17,
-    "userRating": "3,1",
-    "userCount": 69,
+    "userRating": "3,2",
+    "userCount": 75,
     "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
     "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
     "slots": [
@@ -2302,7 +1502,7 @@
     "pressRating": "3,1",
     "pressCount": 26,
     "userRating": "3,7",
-    "userCount": 1418,
+    "userCount": 1442,
     "poster": "https://fr.web.img5.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
     "slots": [
@@ -2343,7 +1543,7 @@
     "pressRating": "2,4",
     "pressCount": 26,
     "userRating": "3,0",
-    "userCount": 5416,
+    "userCount": 5525,
     "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "slots": [
@@ -2409,7 +1609,7 @@
     "pressRating": "3,3",
     "pressCount": 35,
     "userRating": "4,1",
-    "userCount": 4221,
+    "userCount": 4317,
     "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
     "slots": [
@@ -2445,7 +1645,7 @@
     "pressRating": "3,1",
     "pressCount": 23,
     "userRating": "3,6",
-    "userCount": 1008,
+    "userCount": 1033,
     "poster": "https://fr.web.img5.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique.",
     "slots": [
@@ -2471,12 +1671,12 @@
     "title": "Jumanji : Bienvenue dans notre monde",
     "runtime": "2h 01min",
     "genres": "Aventure • Comédie",
-    "rating": "2,9",
-    "ratingNum": 2.9,
+    "rating": "3,0",
+    "ratingNum": 3.0,
     "pressRating": "3,0",
     "pressCount": 10,
-    "userRating": "2,9",
-    "userCount": 670,
+    "userRating": "3,0",
+    "userCount": 724,
     "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
     "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
     "slots": [
@@ -2532,7 +1732,7 @@
     "pressRating": "3,8",
     "pressCount": 36,
     "userRating": "4,3",
-    "userCount": 1432,
+    "userCount": 1513,
     "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
     "slots": [
@@ -2568,7 +1768,7 @@
     "pressRating": "3,8",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 1879,
+    "userCount": 1929,
     "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
     "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
     "slots": [
@@ -2599,7 +1799,7 @@
     "pressRating": "3,0",
     "pressCount": 25,
     "userRating": "3,8",
-    "userCount": 3849,
+    "userCount": 3886,
     "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
     "slots": [
@@ -2630,7 +1830,7 @@
     "pressRating": "3,3",
     "pressCount": 30,
     "userRating": "3,7",
-    "userCount": 2148,
+    "userCount": 2155,
     "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
     "slots": [
@@ -2656,7 +1856,7 @@
     "pressRating": "4,3",
     "pressCount": 43,
     "userRating": "3,9",
-    "userCount": 2998,
+    "userCount": 3032,
     "poster": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
     "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
     "slots": [
@@ -2679,7 +1879,7 @@
     "pressRating": "4,2",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 163,
+    "userCount": 291,
     "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
     "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
     "slots": [
@@ -2710,12 +1910,12 @@
     "title": "Avis de tempête",
     "runtime": "1h 31min",
     "genres": "Comédie",
-    "rating": "2,4",
-    "ratingNum": 2.4,
+    "rating": "2,1",
+    "ratingNum": 2.1,
     "pressRating": "3,0",
     "pressCount": 6,
-    "userRating": "2,4",
-    "userCount": 12,
+    "userRating": "2,1",
+    "userCount": 70,
     "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
     "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
     "slots": [
@@ -2756,12 +1956,12 @@
     "title": "L’Homme qui s’envola",
     "runtime": "1h 37min",
     "genres": "Thriller",
-    "rating": "4,0",
-    "ratingNum": 4.0,
+    "rating": "3,5",
+    "ratingNum": 3.5,
     "pressRating": "3,2",
     "pressCount": 8,
-    "userRating": "4,0",
-    "userCount": 45,
+    "userRating": "3,5",
+    "userCount": 149,
     "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
     "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
     "slots": [
@@ -2807,7 +2007,7 @@
     "pressRating": "2,4",
     "pressCount": 26,
     "userRating": "3,0",
-    "userCount": 5416,
+    "userCount": 5525,
     "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "slots": [
@@ -2883,12 +2083,12 @@
     "title": "Jumanji : Bienvenue dans notre monde",
     "runtime": "2h 01min",
     "genres": "Aventure • Comédie",
-    "rating": "2,9",
-    "ratingNum": 2.9,
+    "rating": "3,0",
+    "ratingNum": 3.0,
     "pressRating": "3,0",
     "pressCount": 10,
-    "userRating": "2,9",
-    "userCount": 670,
+    "userRating": "3,0",
+    "userCount": 724,
     "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
     "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
     "slots": [
@@ -2954,7 +2154,7 @@
     "pressRating": "3,8",
     "pressCount": 36,
     "userRating": "4,3",
-    "userCount": 1432,
+    "userCount": 1513,
     "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
     "slots": [
@@ -2995,7 +2195,7 @@
     "pressRating": "3,1",
     "pressCount": 26,
     "userRating": "3,7",
-    "userCount": 1418,
+    "userCount": 1442,
     "poster": "https://fr.web.img5.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
     "slots": [
@@ -3036,7 +2236,7 @@
     "pressRating": "3,3",
     "pressCount": 35,
     "userRating": "4,1",
-    "userCount": 4221,
+    "userCount": 4317,
     "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
     "slots": [
@@ -3077,7 +2277,7 @@
     "pressRating": "3,1",
     "pressCount": 23,
     "userRating": "3,6",
-    "userCount": 1008,
+    "userCount": 1033,
     "poster": "https://fr.web.img5.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique.",
     "slots": [
@@ -3113,7 +2313,7 @@
     "pressRating": "3,0",
     "pressCount": 25,
     "userRating": "3,8",
-    "userCount": 3849,
+    "userCount": 3886,
     "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
     "slots": [
@@ -3144,12 +2344,12 @@
     "title": "Angry Birds - La grande envolée",
     "runtime": "1h 38min",
     "genres": "Animation • Famille",
-    "rating": "3,1",
-    "ratingNum": 3.1,
+    "rating": "3,2",
+    "ratingNum": 3.2,
     "pressRating": "2,7",
     "pressCount": 17,
-    "userRating": "3,1",
-    "userCount": 69,
+    "userRating": "3,2",
+    "userCount": 75,
     "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
     "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
     "slots": [
@@ -3185,7 +2385,7 @@
     "pressRating": "3,9",
     "pressCount": 34,
     "userRating": "4,1",
-    "userCount": 5323,
+    "userCount": 5523,
     "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
     "slots": [
@@ -3256,7 +2456,7 @@
     "pressRating": "3,8",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 1879,
+    "userCount": 1929,
     "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
     "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
     "slots": [
@@ -3318,7 +2518,7 @@
     "pressRating": "3,3",
     "pressCount": 30,
     "userRating": "3,7",
-    "userCount": 2148,
+    "userCount": 2152,
     "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
     "slots": [
@@ -3344,7 +2544,7 @@
     "pressRating": "4,2",
     "pressCount": 30,
     "userRating": "4,4",
-    "userCount": 1068,
+    "userCount": 1111,
     "poster": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
     "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables.",
     "slots": [
@@ -3365,7 +2565,7 @@
     "pressRating": "4,3",
     "pressCount": 43,
     "userRating": "3,9",
-    "userCount": 3000,
+    "userCount": 3032,
     "poster": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
     "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
     "slots": [
@@ -3388,7 +2588,7 @@
     "pressRating": "4,2",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 163,
+    "userCount": 291,
     "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
     "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
     "slots": [
@@ -3419,12 +2619,12 @@
     "title": "Avis de tempête",
     "runtime": "1h 31min",
     "genres": "Comédie",
-    "rating": "2,4",
-    "ratingNum": 2.4,
+    "rating": "2,1",
+    "ratingNum": 2.1,
     "pressRating": "3,0",
     "pressCount": 6,
-    "userRating": "2,4",
-    "userCount": 12,
+    "userRating": "2,1",
+    "userCount": 70,
     "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
     "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
     "slots": [
@@ -3465,12 +2665,12 @@
     "title": "L’Homme qui s’envola",
     "runtime": "1h 37min",
     "genres": "Thriller",
-    "rating": "4,0",
-    "ratingNum": 4.0,
+    "rating": "3,5",
+    "ratingNum": 3.5,
     "pressRating": "3,2",
     "pressCount": 8,
-    "userRating": "4,0",
-    "userCount": 45,
+    "userRating": "3,5",
+    "userCount": 149,
     "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
     "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
     "slots": [
@@ -3516,7 +2716,7 @@
     "pressRating": "2,4",
     "pressCount": 26,
     "userRating": "3,0",
-    "userCount": 5416,
+    "userCount": 5525,
     "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "slots": [
@@ -3592,12 +2792,12 @@
     "title": "Jumanji : Bienvenue dans notre monde",
     "runtime": "2h 01min",
     "genres": "Aventure • Comédie",
-    "rating": "2,9",
-    "ratingNum": 2.9,
+    "rating": "3,0",
+    "ratingNum": 3.0,
     "pressRating": "3,0",
     "pressCount": 10,
-    "userRating": "2,9",
-    "userCount": 670,
+    "userRating": "3,0",
+    "userCount": 724,
     "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
     "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
     "slots": [
@@ -3663,7 +2863,7 @@
     "pressRating": "3,8",
     "pressCount": 36,
     "userRating": "4,3",
-    "userCount": 1432,
+    "userCount": 1513,
     "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
     "slots": [
@@ -3704,7 +2904,7 @@
     "pressRating": "3,1",
     "pressCount": 26,
     "userRating": "3,7",
-    "userCount": 1418,
+    "userCount": 1442,
     "poster": "https://fr.web.img5.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
     "slots": [
@@ -3745,7 +2945,7 @@
     "pressRating": "3,3",
     "pressCount": 35,
     "userRating": "4,1",
-    "userCount": 4221,
+    "userCount": 4317,
     "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
     "slots": [
@@ -3786,7 +2986,7 @@
     "pressRating": "3,1",
     "pressCount": 23,
     "userRating": "3,6",
-    "userCount": 1008,
+    "userCount": 1033,
     "poster": "https://fr.web.img5.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique.",
     "slots": [
@@ -3822,7 +3022,7 @@
     "pressRating": "3,0",
     "pressCount": 25,
     "userRating": "3,8",
-    "userCount": 3849,
+    "userCount": 3886,
     "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
     "slots": [
@@ -3853,12 +3053,12 @@
     "title": "Angry Birds - La grande envolée",
     "runtime": "1h 38min",
     "genres": "Animation • Famille",
-    "rating": "3,1",
-    "ratingNum": 3.1,
+    "rating": "3,2",
+    "ratingNum": 3.2,
     "pressRating": "2,7",
     "pressCount": 17,
-    "userRating": "3,1",
-    "userCount": 69,
+    "userRating": "3,2",
+    "userCount": 75,
     "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
     "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
     "slots": [
@@ -3889,7 +3089,7 @@
     "pressRating": "3,9",
     "pressCount": 34,
     "userRating": "4,1",
-    "userCount": 5323,
+    "userCount": 5523,
     "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
     "slots": [
@@ -3960,7 +3160,7 @@
     "pressRating": "3,8",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 1879,
+    "userCount": 1929,
     "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
     "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
     "slots": [
@@ -4038,7 +3238,7 @@
     "pressRating": "4,6",
     "pressCount": 5,
     "userRating": "4,3",
-    "userCount": 21906,
+    "userCount": 21952,
     "poster": "https://fr.web.img3.acsta.net/medias/nmedia/18/36/07/35/19255615.jpg",
     "synopsis": "",
     "slots": [
@@ -4059,7 +3259,7 @@
     "pressRating": "4,2",
     "pressCount": 30,
     "userRating": "4,4",
-    "userCount": 1068,
+    "userCount": 1111,
     "poster": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
     "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables.",
     "slots": [
@@ -4080,7 +3280,7 @@
     "pressRating": "3,3",
     "pressCount": 30,
     "userRating": "3,7",
-    "userCount": 2148,
+    "userCount": 2155,
     "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
     "slots": [
@@ -4101,7 +3301,7 @@
     "pressRating": "4,3",
     "pressCount": 43,
     "userRating": "3,9",
-    "userCount": 3000,
+    "userCount": 3032,
     "poster": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
     "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
     "slots": [
@@ -4145,7 +3345,7 @@
     "pressRating": "4,2",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 163,
+    "userCount": 291,
     "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
     "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
     "slots": [
@@ -4176,12 +3376,12 @@
     "title": "Avis de tempête",
     "runtime": "1h 31min",
     "genres": "Comédie",
-    "rating": "2,4",
-    "ratingNum": 2.4,
+    "rating": "2,1",
+    "ratingNum": 2.1,
     "pressRating": "3,0",
     "pressCount": 6,
-    "userRating": "2,4",
-    "userCount": 12,
+    "userRating": "2,1",
+    "userCount": 70,
     "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
     "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
     "slots": [
@@ -4222,12 +3422,12 @@
     "title": "L’Homme qui s’envola",
     "runtime": "1h 37min",
     "genres": "Thriller",
-    "rating": "4,0",
-    "ratingNum": 4.0,
+    "rating": "3,5",
+    "ratingNum": 3.5,
     "pressRating": "3,2",
     "pressCount": 8,
-    "userRating": "4,0",
-    "userCount": 45,
+    "userRating": "3,5",
+    "userCount": 149,
     "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
     "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
     "slots": [
@@ -4273,7 +3473,7 @@
     "pressRating": "2,4",
     "pressCount": 26,
     "userRating": "3,0",
-    "userCount": 5416,
+    "userCount": 5525,
     "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "slots": [
@@ -4354,7 +3554,7 @@
     "pressRating": "3,9",
     "pressCount": 34,
     "userRating": "4,1",
-    "userCount": 5323,
+    "userCount": 5523,
     "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
     "slots": [
@@ -4430,12 +3630,12 @@
     "title": "Jumanji : Bienvenue dans notre monde",
     "runtime": "2h 01min",
     "genres": "Aventure • Comédie",
-    "rating": "2,9",
-    "ratingNum": 2.9,
+    "rating": "3,0",
+    "ratingNum": 3.0,
     "pressRating": "3,0",
     "pressCount": 10,
-    "userRating": "2,9",
-    "userCount": 670,
+    "userRating": "3,0",
+    "userCount": 724,
     "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
     "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
     "slots": [
@@ -4501,7 +3701,7 @@
     "pressRating": "3,8",
     "pressCount": 36,
     "userRating": "4,3",
-    "userCount": 1432,
+    "userCount": 1513,
     "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
     "slots": [
@@ -4542,7 +3742,7 @@
     "pressRating": "3,3",
     "pressCount": 35,
     "userRating": "4,1",
-    "userCount": 4221,
+    "userCount": 4317,
     "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
     "slots": [
@@ -4583,7 +3783,7 @@
     "pressRating": "3,0",
     "pressCount": 25,
     "userRating": "3,8",
-    "userCount": 3849,
+    "userCount": 3886,
     "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
     "slots": [
@@ -4619,7 +3819,7 @@
     "pressRating": "3,8",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 1879,
+    "userCount": 1929,
     "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
     "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
     "slots": [
@@ -4655,7 +3855,7 @@
     "pressRating": "4,2",
     "pressCount": 30,
     "userRating": "4,4",
-    "userCount": 1063,
+    "userCount": 1099,
     "poster": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
     "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables.",
     "slots": [
@@ -4691,7 +3891,7 @@
     "pressRating": "4,3",
     "pressCount": 43,
     "userRating": "3,9",
-    "userCount": 2998,
+    "userCount": 3018,
     "poster": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
     "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
     "slots": [
@@ -4732,7 +3932,7 @@
     "pressRating": "3,3",
     "pressCount": 30,
     "userRating": "3,7",
-    "userCount": 2148,
+    "userCount": 2152,
     "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
     "slots": [
@@ -4791,7 +3991,7 @@
     "pressRating": "4,2",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 163,
+    "userCount": 291,
     "poster": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
     "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
     "slots": [
@@ -4822,12 +4022,12 @@
     "title": "Avis de tempête",
     "runtime": "1h 31min",
     "genres": "Comédie",
-    "rating": "2,4",
-    "ratingNum": 2.4,
+    "rating": "2,1",
+    "ratingNum": 2.1,
     "pressRating": "3,0",
     "pressCount": 6,
-    "userRating": "2,4",
-    "userCount": 12,
+    "userRating": "2,1",
+    "userCount": 70,
     "poster": "https://fr.web.img6.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
     "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée.",
     "slots": [
@@ -4868,12 +4068,12 @@
     "title": "L’Homme qui s’envola",
     "runtime": "1h 37min",
     "genres": "Thriller",
-    "rating": "4,0",
-    "ratingNum": 4.0,
+    "rating": "3,5",
+    "ratingNum": 3.5,
     "pressRating": "3,2",
     "pressCount": 8,
-    "userRating": "4,0",
-    "userCount": 45,
+    "userRating": "3,5",
+    "userCount": 149,
     "poster": "https://fr.web.img3.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
     "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
     "slots": [
@@ -4919,7 +4119,7 @@
     "pressRating": "2,4",
     "pressCount": 26,
     "userRating": "3,0",
-    "userCount": 5416,
+    "userCount": 5525,
     "poster": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "slots": [
@@ -5000,7 +4200,7 @@
     "pressRating": "3,9",
     "pressCount": 34,
     "userRating": "4,1",
-    "userCount": 5323,
+    "userCount": 5523,
     "poster": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
     "slots": [
@@ -5076,12 +4276,12 @@
     "title": "Jumanji : Bienvenue dans notre monde",
     "runtime": "2h 01min",
     "genres": "Aventure • Comédie",
-    "rating": "2,9",
-    "ratingNum": 2.9,
+    "rating": "3,0",
+    "ratingNum": 3.0,
     "pressRating": "3,0",
     "pressCount": 10,
-    "userRating": "2,9",
-    "userCount": 670,
+    "userRating": "3,0",
+    "userCount": 724,
     "poster": "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
     "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
     "slots": [
@@ -5147,7 +4347,7 @@
     "pressRating": "3,8",
     "pressCount": 36,
     "userRating": "4,3",
-    "userCount": 1432,
+    "userCount": 1513,
     "poster": "https://fr.web.img3.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.",
     "slots": [
@@ -5188,7 +4388,7 @@
     "pressRating": "3,3",
     "pressCount": 35,
     "userRating": "4,1",
-    "userCount": 4221,
+    "userCount": 4317,
     "poster": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
     "slots": [
@@ -5229,7 +4429,7 @@
     "pressRating": "3,0",
     "pressCount": 25,
     "userRating": "3,8",
-    "userCount": 3849,
+    "userCount": 3886,
     "poster": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
     "slots": [
@@ -5255,12 +4455,12 @@
     "title": "Angry Birds - La grande envolée",
     "runtime": "1h 38min",
     "genres": "Animation • Famille",
-    "rating": "3,1",
-    "ratingNum": 3.1,
+    "rating": "3,2",
+    "ratingNum": 3.2,
     "pressRating": "2,7",
     "pressCount": 17,
-    "userRating": "3,1",
-    "userCount": 69,
+    "userRating": "3,2",
+    "userCount": 75,
     "poster": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
     "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
     "slots": [
@@ -5296,7 +4496,7 @@
     "pressRating": "3,8",
     "pressCount": 44,
     "userRating": "4,3",
-    "userCount": 1879,
+    "userCount": 1929,
     "poster": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
     "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
     "slots": [
@@ -5332,7 +4532,7 @@
     "pressRating": "4,2",
     "pressCount": 30,
     "userRating": "4,4",
-    "userCount": 1063,
+    "userCount": 1099,
     "poster": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
     "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables.",
     "slots": [
@@ -5363,7 +4563,7 @@
     "pressRating": "4,3",
     "pressCount": 43,
     "userRating": "3,9",
-    "userCount": 2998,
+    "userCount": 3018,
     "poster": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
     "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
     "slots": [
@@ -5394,7 +4594,7 @@
     "pressRating": "3,3",
     "pressCount": 30,
     "userRating": "3,7",
-    "userCount": 2148,
+    "userCount": 2152,
     "poster": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
     "slots": [
@@ -5420,7 +4620,7 @@
     "pressRating": "4,7",
     "pressCount": 28,
     "userRating": "4,5",
-    "userCount": 89356,
+    "userCount": 89366,
     "poster": "https://fr.web.img6.acsta.net/medias/nmedia/18/67/90/93/19057560.jpg",
     "synopsis": "Walt Kowalski est un ancien de la guerre de Corée, un homme inflexible, amer et pétri de préjugés surannés. Hormis sa chienne Daisy, il ne fait confiance qu'à son M-1, toujours propre, toujours prêt à l'usage...",
     "slots": [
@@ -5464,7 +4664,7 @@
     "pressRating": "4,1",
     "pressCount": 29,
     "userRating": "3,7",
-    "userCount": 23163,
+    "userCount": 23167,
     "poster": "https://fr.web.img2.acsta.net/medias/nmedia/18/65/43/72/19106205.jpg",
     "synopsis": "William Harford, médecin, mène une paisible existence familiale. Jusqu'au jour où sa femme, Alice, lui avoue avoir eut le désir de le tromper quelques mois auparavant...",
     "slots": [
@@ -5508,7 +4708,7 @@
     "pressRating": "3,7",
     "pressCount": 27,
     "userRating": "4,2",
-    "userCount": 60776,
+    "userCount": 60778,
     "poster": "https://fr.web.img6.acsta.net/medias/nmedia/18/35/94/63/18458444.jpg",
     "synopsis": "L'ascension irrésistible d'un trafiquant d'armes dans le monde du crime, aux quatre coins du monde, au gré des guerres et des luttes de pouvoir, ses trahisons, ses amours, et la traque que lui mène sans relâche un agent du FBI qui a juré sa perte...",
     "slots": [
@@ -5552,7 +4752,7 @@
     "pressRating": "4,9",
     "pressCount": 25,
     "userRating": "4,4",
-    "userCount": 81849,
+    "userCount": 81867,
     "poster": "https://fr.web.img4.acsta.net/medias/nmedia/18/35/48/67/18409541.jpg",
     "synopsis": "Replié sur lui-même, l'entraîneur Frankie Dunn vit dans un désert affectif, en évitant toute relation qui pourrait accroître sa douleur et sa culpabilité. Un jour, une trentenaire pousse la porte de son gymnase à la recherche d'un coach...",
     "slots": [
@@ -5575,7 +4775,7 @@
     "pressRating": "5,0",
     "pressCount": 6,
     "userRating": "4,4",
-    "userCount": 13074,
+    "userCount": 13078,
     "poster": "https://fr.web.img6.acsta.net/img/c4/69/c46930fc64babca03dd65d2ab4c76dd8.jpg",
     "synopsis": "Le décès de son père oblige un homme à reprendre l'entreprise familiale de prêts à la construction, qui permet aux plus déshérités de se loger. Il entre en conflit avec l'homme le plus riche de la ville, qui tente de ruiner ses efforts...",
     "slots": [
@@ -5619,7 +4819,7 @@
     "pressRating": "4,3",
     "pressCount": 39,
     "userRating": "4,4",
-    "userCount": 2314,
+    "userCount": 2321,
     "poster": "https://fr.web.img3.acsta.net/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
     "synopsis": "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit.",
     "slots": [
@@ -5642,7 +4842,7 @@
     "pressRating": "3,9",
     "pressCount": 16,
     "userRating": "4,0",
-    "userCount": 23995,
+    "userCount": 24002,
     "poster": "https://fr.web.img4.acsta.net/pictures/19/06/06/16/05/0717425.jpg",
     "synopsis": "Middlesex, Iowa, 1988. Donnie Darko est un adolescent de seize ans pas comme les autres. Introverti et émotionnellement perturbé, il entretient une amitié avec un certain Frank, un lapin géant que lui seul peut voir et entendre...",
     "slots": [
@@ -5665,7 +4865,7 @@
     "pressRating": "4,7",
     "pressCount": 19,
     "userRating": "4,0",
-    "userCount": 28039,
+    "userCount": 28043,
     "poster": "https://fr.web.img5.acsta.net/pictures/21/12/08/16/03/5133751.jpg",
     "synopsis": "Un violent accident de voiture sur la route de Mulholland Drive sauve une femme de ses poursuivants. Hagarde, la belle s’enfonce dans la nature et se réfugie dans une demeure inoccupée. Le lendemain, Betty Elms débarque à l’aéroport de Los Angeles. Actrice, elle compte bien devenir une star, et sa tante, partie sur un tournage, lui prête son appartement. Dans la salle de bains, Betty découvre avec surprise l’accidentée, terrée et terrifiée. Prise de compassion pour l’infortunée, qui se révèle amnésique, elle décide de l’héberger tout en l’aidant à retrouver peu à peu des bribes de son passé. Leurs seuls indices résident dans un sac rempli d’argent et une mystérieuse clé bleue...",
     "slots": [
@@ -5673,6 +4873,50 @@
       "time": "20:00",
       "version": "VOST",
       "url": "https://www.ugc.fr/reservationSeances.html?id=330091512103&part=all"
+     }
+    ]
+   }
+  ],
+  "2027-01-14": [
+   {
+    "id": "1000049433",
+    "title": "Everest: The Other Side",
+    "runtime": "2h 00min",
+    "genres": "Documentaire",
+    "rating": "—",
+    "ratingNum": 0.0,
+    "pressRating": null,
+    "pressCount": 0,
+    "userRating": null,
+    "userCount": 0,
+    "poster": "https://fr.web.img3.acsta.net/img/c1/f8/c1f8b773a282b9faaef42eeab3f37b84.jpg",
+    "synopsis": "Les skieurs-alpinistes de haut niveau Jim Morrison et Hilaree Nelson sont tombés profondément amoureux alors qu’ils s’imposaient au sommet de leur discipline. Leur ambition s’est muée en un rêve commun : gravir la face nord de l’Everest puis la redescendre à ski.",
+    "slots": [
+     {
+      "time": "19:30",
+      "version": "VOST",
+      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512764&part=all"
+     }
+    ]
+   },
+   {
+    "id": "47395",
+    "title": "Lost in Translation",
+    "runtime": "1h 42min",
+    "genres": "Comédie dramatique • Romance",
+    "rating": "3,9",
+    "ratingNum": 3.9,
+    "pressRating": "4,5",
+    "pressCount": 20,
+    "userRating": "3,9",
+    "userCount": 34555,
+    "poster": "https://fr.web.img2.acsta.net/medias/nmedia/18/35/15/97/18365406.jpg",
+    "synopsis": "Bob, acteur sur le déclin, se rend à Tokyo pour touner un spot publicitaire. Dans le même hôtel que lui se trouve Charlotte, une Américaine accompagnant son mari, photographe de mode. Se sentant délaissée, celle-ci cherche un peu d'attention...",
+    "slots": [
+     {
+      "time": "20:00",
+      "version": "VOST",
+      "url": "https://www.ugc.fr/reservationSeances.html?id=330091512104&part=all"
      }
     ]
    }
